@@ -1,0 +1,3 @@
+import { ImageResponse } from 'next/og'
+export const size = { width: 1200, height: 630 }, contentType = 'image/png', alt = 'Galeria da faculdade, Estevam Souza'
+export default () => new ImageResponse(<div style={{ width: '100%', height: '100%', display: 'flex', flexDirection: 'column', justifyContent: 'center', padding: 80, background: '#151518', color: '#fff' }}><div style={{ fontSize: 34, color: '#cdcdcd' }}>Sistemas de Informação</div><div style={{ fontSize: 150, fontWeight: 900, letterSpacing: -6 }}>MINHA</div><div style={{ display: 'flex', fontSize: 120 }}><span style={{ color: '#effb53', marginRight: 30 }}>FORMATURA</span></div></div>, size)
